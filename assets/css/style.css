@@ -593,6 +593,14 @@ hr {
   overflow-wrap: break-word;
 }
 
+/* Optional publication credit, separate from verse. */
+.poem-publication {
+  margin: 1.5rem 0 0;
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  color: var(--ink-faint);
+}
+
 /* Understated Previous / Next Text Navigation (Refined from Direction 01) */
 .poem-nav {
   margin-top: 3.5rem;

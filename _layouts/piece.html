@@ -20,6 +20,10 @@ layout: default
     {{ formatted_content }}
   </div>
 
+  {% if page.publication %}
+    <p class="poem-publication">{{ page.publication | escape }}</p>
+  {% endif %}
+
   {% assign pieces = site.writing | sort_natural: "title" %}
   {% assign prev_piece = nil %}
   {% assign next_piece = nil %}
