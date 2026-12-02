@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: prose
 title: About
 permalink: /about/
 ---
